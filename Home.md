@@ -9,4 +9,5 @@ Models are found in `/app/Models/`
 The pattern for accessing data is:
 - AJAX request to a api url `/v1/api/clients`
 - This url will be set as GET/POST etc in the `api-routes.php`
-- This url will corispond with a controller and method on that controller `$r->get('/clients', ['ClientController', 'show']);`
+- This url will corispond with a controller and method on that controller 
+`$r->get('/clients', ['ClientController', 'show']);`
