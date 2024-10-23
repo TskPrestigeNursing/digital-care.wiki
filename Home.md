@@ -11,3 +11,5 @@ The pattern for accessing data is:
 - This url will be set as GET/POST etc in the `api-routes.php`
 - This url will corispond with a controller and method on that controller 
 `$r->get('/clients', ['ClientController', 'show']);`
+- In the controller you will then model data in the database and write you SQL queries in the models. This is to encapsulate the actual logic and reduce the amount of code in the controller. If modelling data is not suitable for what you want to achieve you can create an action instead.
+- The result will then be returned as raw JSON to the front end and all DOM manipulation will be done there, this will allow us to potentially reuse the same API endpoint in multiple places in the front end.
